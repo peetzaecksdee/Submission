@@ -41,6 +41,9 @@ const App = () => {
       <Header text={"Give Feedback"} />
       <Rating onClick={onClickRating} />
       <Header text={"Statistics"} /> 
+      <p>good {good}</p>
+      <p>neutral {neutral}</p>
+      <p>bad {bad}</p>
     </div>
   )
 }
